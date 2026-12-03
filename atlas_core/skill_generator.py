@@ -24,7 +24,7 @@ def generate_chatgpt_skill(output_dir: str | Path, *, force: bool = False) -> Pa
 def _render_skill() -> str:
     return """---
 name: atlas-core-loop
-description: Run bounded Atlas Core analysis for repo reviews, architecture decisions, root-cause analysis, comparisons, learning, or prompt improvement.
+description: Run bounded Atlas Core analysis through the atlas CLI (atlas run, atlas routes) for repo reviews, architecture decisions, root-cause analysis, comparisons, learning, or prompt improvement. Use only when the user explicitly asks for Atlas Core or atlas run; the prompt-based atlas skill covers /atlas and the other slash commands.
 ---
 
 # Atlas Core Loop
