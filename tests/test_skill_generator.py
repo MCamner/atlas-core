@@ -18,6 +18,9 @@ class TestSkillGenerator(unittest.TestCase):
         self.assertEqual(package.name, "atlas-core-loop")
         self.assertIn("name: atlas-core-loop", skill)
         self.assertIn("atlas run", skill)
+        # Only explicit Atlas Core requests should load it; general analysis
+        # requests belong to the prompt-based atlas skill.
+        self.assertIn("Use only when the user explicitly asks for Atlas Core", skill)
         self.assertIn("explicit approval", skill)
         self.assertIn("Execute the selected route", skill)
         # A run that did not pass still prints the route template; the skill
