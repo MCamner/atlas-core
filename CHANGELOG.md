@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add `verifier-atlas-core`, a shared Codex/Claude skill for isolated runtime verification.
+
 ## v1.1.0 — 2026-10-25
 
 Deterministic review topics and targeted observations added after `v1.0.0`.

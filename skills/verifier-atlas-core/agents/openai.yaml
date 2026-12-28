@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify atlas-core"
+  short_description: "Verifiera atlas-core genom isolerad körning"
+  default_prompt: "Använd $verifier-atlas-core för att verifiera ändringen med riktig körning och rapportera evidens."
